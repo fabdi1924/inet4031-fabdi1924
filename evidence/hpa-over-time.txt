@@ -1,0 +1,424 @@
+05:07:43
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 10%/60%   1         4         1          13m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (39m ago)   39m
+---
+05:07:48
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 10%/60%   1         4         1          13m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (39m ago)   39m
+---
+05:07:54
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 34%/60%   1         4         1          13m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (39m ago)   39m
+---
+05:08:00
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 34%/60%   1         4         1          13m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (39m ago)   39m
+---
+05:08:06
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 34%/60%   1         4         1          13m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (39m ago)   40m
+---
+05:08:12
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 46%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:18
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 46%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:23
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 42%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:28
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 42%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:34
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 42%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:40
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 60%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:47
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 60%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:53
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 52%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:08:59
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 52%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:09:04
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 52%/60%   1         4         1          14m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   40m
+---
+05:09:09
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 56%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (40m ago)   41m
+---
+05:09:15
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 56%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+---
+05:09:20
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 56%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+---
+05:09:25
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 92%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   0/1     Running   0             4s
+---
+05:09:32
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 92%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   0/1     Running   1 (6s ago)    9s
+---
+05:09:37
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 92%/60%   1         4         1          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   0/1     Running   1 (11s ago)   14s
+---
+05:09:42
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 94%/60%   1         4         2          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   1/1     Running   1 (21s ago)   24s
+---
+05:09:52
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 94%/60%   1         4         2          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   1/1     Running   1 (27s ago)   30s
+---
+05:09:58
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 72%/60%   1         4         2          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   1/1     Running   1 (33s ago)   36s
+---
+05:10:05
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 72%/60%   1         4         2          15m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   41m
+web-8465f5f468-rkf2t   1/1     Running   1 (39s ago)   42s
+---
+05:10:10
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 37%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (41m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (45s ago)   48s
+---
+05:10:16
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 37%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (50s ago)   53s
+---
+05:10:21
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 37%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (56s ago)   59s
+---
+05:10:27
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 45%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (61s ago)   64s
+---
+05:10:32
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 45%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (67s ago)   70s
+---
+05:10:38
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 45%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (72s ago)   75s
+---
+05:10:43
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 64%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (77s ago)   80s
+---
+05:10:48
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 64%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (82s ago)   85s
+---
+05:10:53
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 64%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (88s ago)   91s
+---
+05:10:59
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 66%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (93s ago)   96s
+---
+05:11:04
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 66%/60%   1         4         2          16m
+NAME                   READY   STATUS    RESTARTS      AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)   42m
+web-8465f5f468-rkf2t   1/1     Running   1 (98s ago)   101s
+---
+05:11:09
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 70%/60%   1         4         2          17m
+NAME                   READY   STATUS    RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (42m ago)    43m
+web-8465f5f468-rkf2t   1/1     Running   1 (105s ago)   108s
+---
+05:11:16
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 70%/60%   1         4         2          17m
+NAME                   READY   STATUS              RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running             1 (43m ago)    43m
+web-8465f5f468-rkf2t   1/1     Running             1 (114s ago)   117s
+web-8465f5f468-wh5k7   0/1     ContainerCreating   0              9s
+---
+05:11:25
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 70%/60%   1         4         2          17m
+NAME                   READY   STATUS    RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (43m ago)    43m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m5s ago)   2m8s
+web-8465f5f468-wh5k7   0/1     Error     0              20s
+---
+05:11:36
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 71%/60%   1         4         3          17m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (43m ago)     43m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m19s ago)   2m22s
+web-8465f5f468-wh5k7   0/1     Running   2 (23s ago)     34s
+---
+05:11:50
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 49%/60%   1         4         3          17m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (43m ago)     43m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m26s ago)   2m29s
+web-8465f5f468-wh5k7   1/1     Running   2 (30s ago)     41s
+---
+05:11:57
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 49%/60%   1         4         3          17m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (43m ago)     43m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m32s ago)   2m35s
+web-8465f5f468-wh5k7   1/1     Running   2 (36s ago)     47s
+---
+05:12:03
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 39%/60%   1         4         3          17m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (43m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m41s ago)   2m44s
+web-8465f5f468-wh5k7   1/1     Running   2 (45s ago)     56s
+---
+05:12:12
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 39%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m47s ago)   2m50s
+web-8465f5f468-wh5k7   1/1     Running   2 (51s ago)     62s
+---
+05:12:18
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 15%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m52s ago)   2m55s
+web-8465f5f468-wh5k7   1/1     Running   2 (56s ago)     67s
+---
+05:12:23
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 15%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (2m58s ago)   3m1s
+web-8465f5f468-wh5k7   1/1     Running   2 (62s ago)     73s
+---
+05:12:29
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 15%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)    44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m3s ago)   3m6s
+web-8465f5f468-wh5k7   1/1     Running   2 (67s ago)    78s
+---
+05:12:34
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 16%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)    44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m9s ago)   3m12s
+web-8465f5f468-wh5k7   1/1     Running   2 (73s ago)    84s
+---
+05:12:40
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 16%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m16s ago)   3m19s
+web-8465f5f468-wh5k7   1/1     Running   2 (80s ago)     91s
+---
+05:12:47
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 14%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m22s ago)   3m25s
+web-8465f5f468-wh5k7   1/1     Running   2 (86s ago)     97s
+---
+05:12:53
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 14%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m28s ago)   3m31s
+web-8465f5f468-wh5k7   1/1     Running   2 (92s ago)     103s
+---
+05:12:59
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 14%/60%   1         4         3          18m
+NAME                   READY   STATUS    RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running   1 (44m ago)     44m
+web-8465f5f468-rkf2t   1/1     Running   1 (3m34s ago)   3m37s
+web-8465f5f468-wh5k7   1/1     Running   2 (98s ago)     109s
+---
+05:13:05
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 17%/60%   1         4         3          18m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (44m ago)     45m
+web-8465f5f468-rkf2t   1/1     Running       1 (3m40s ago)   3m43s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (104s ago)    115s
+---
+05:13:11
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 17%/60%   1         4         3          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Running       1 (3m47s ago)   3m50s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (111s ago)    2m2s
+---
+05:13:18
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 13%/60%   1         4         2          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Running       1 (3m53s ago)   3m56s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (117s ago)    2m8s
+---
+05:13:24
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 13%/60%   1         4         2          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Running       1 (3m58s ago)   4m1s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (2m2s ago)    2m13s
+---
+05:13:29
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 13%/60%   1         4         2          19m
+NAME                   READY   STATUS        RESTARTS       AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)    45m
+web-8465f5f468-rkf2t   1/1     Running       1 (4m4s ago)   4m7s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (2m8s ago)   2m19s
+---
+05:13:35
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 20%/60%   1         4         2          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Terminating   1 (4m16s ago)   4m19s
+web-8465f5f468-wh5k7   1/1     Terminating   2 (2m20s ago)   2m31s
+---
+05:13:47
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 20%/60%   1         4         2          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Terminating   1 (4m23s ago)   4m26s
+web-8465f5f468-wh5k7   0/1     Error         2 (2m27s ago)   2m38s
+---
+05:13:55
+NAME      REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web-hpa   Deployment/web   cpu: 10%/60%   1         4         1          19m
+NAME                   READY   STATUS        RESTARTS        AGE
+web-8465f5f468-7pqwg   1/1     Running       1 (45m ago)     45m
+web-8465f5f468-rkf2t   1/1     Terminating   1 (4m29s ago)   4m32s
+---
