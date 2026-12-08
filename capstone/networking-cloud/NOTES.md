@@ -4,7 +4,7 @@ Environment: single-node k3s on inet4031, Ubuntu 26.04, arm64, ~1.6Gi RAM.
 Repo default branch: master (no main). PR base is always master.
 Track folder: capstone/networking-cloud/.
 
-## Business problem (in my words)
+## Business problem 
 
 Sam Whitfield (Platform Team lead) is asking on behalf of Marcus Reyes (CTO)
 and Dana Okafor (Director of Operations). Harborlight just won a depot
