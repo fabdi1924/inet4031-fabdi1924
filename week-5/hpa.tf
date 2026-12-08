@@ -28,6 +28,7 @@ resource "kubernetes_horizontal_pod_autoscaler_v2" "web" {
     behavior {
       scale_up {
         stabilization_window_seconds = 0
+        select_policy                = "Max"
         policy {
           type           = "Pods"
           value          = 2
@@ -36,6 +37,7 @@ resource "kubernetes_horizontal_pod_autoscaler_v2" "web" {
       }
       scale_down {
         stabilization_window_seconds = 60
+        select_policy                = "Min"
         policy {
           type           = "Pods"
           value          = 1
