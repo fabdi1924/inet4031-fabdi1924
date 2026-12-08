@@ -1,0 +1,46 @@
+### Environment Checkpoint — 2026-12-08T01:47:46Z on inet4031
+
+## kubectl get nodes -o wide
+NAME       STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+inet4031   Ready    control-plane   67d   v1.36.4+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-38-generic (arm64)   containerd://2.3.4-k3s1.36
+
+## kubectl get deploy,svc,pods -n default
+NAME                          READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/db            1/1     1            1           29d
+deployment.apps/db-exporter   1/1     1            1           29d
+deployment.apps/web           1/1     1            1           29d
+
+NAME                  TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/db            ClusterIP   10.43.249.247   <none>        5432/TCP   32d
+service/db-exporter   ClusterIP   10.43.72.97     <none>        9187/TCP   29d
+service/kubernetes    ClusterIP   10.43.0.1       <none>        443/TCP    67d
+service/web           ClusterIP   10.43.149.136   <none>        8080/TCP   32d
+
+NAME                               READY   STATUS    RESTARTS      AGE
+pod/db-68dc786d-2djrz              1/1     Running   2 (14d ago)   25d
+pod/db-exporter-5bd684db7b-pgqpg   1/1     Running   4 (14d ago)   29d
+pod/web-7b876d4578-5czsr           1/1     Running   7 (25m ago)   25d
+
+## kubectl get networkpolicy -n default
+NAME         POD-SELECTOR   AGE
+db-clients   app=db         29d
+
+## kubectl get pods -n monitoring
+NAME                                             READY   STATUS    RESTARTS       AGE
+prometheus-kube-state-metrics-86f6b846bf-mt5wr   1/1     Running   23 (14d ago)   53d
+prometheus-prometheus-node-exporter-bcqhk        1/1     Running   23 (14d ago)   53d
+prometheus-server-6944b769c9-bcb42               2/2     Running   33 (14d ago)   46d
+
+## health check http_code
+200
+
+## kubectl top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+inet4031   220m         22%      904Mi           55%         
+
+## tail -5 ~/deploy.log
+2026-12-08 01:38:02 up to date at 7549484
+2026-12-08 01:40:02 up to date at 7549484
+2026-12-08 01:42:03 up to date at 7549484
+2026-12-08 01:44:01 up to date at 7549484
+2026-12-08 01:46:01 up to date at 7549484
