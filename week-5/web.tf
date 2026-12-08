@@ -7,6 +7,13 @@ resource "kubernetes_deployment_v1" "web" {
   spec {
     replicas = 1
 
+    strategy {
+      type = "RollingUpdate"
+      rolling_update {
+        max_unavailable = "0"
+        max_surge       = "1"
+      }
+    }
     selector {
       match_labels = { app = "web" }
     }
@@ -47,7 +54,7 @@ resource "kubernetes_deployment_v1" "web" {
             }
             limits = {
               cpu    = "500m"
-              memory = "256Mi"
+              memory = "128Mi"
             }
           }
 
