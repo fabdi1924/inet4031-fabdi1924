@@ -1,0 +1,58 @@
+### TOOL-VERSIONS — 2026-12-08T02:11:20Z on inet4031
+
+## kubectl
+Client Version: v1.36.4+k3s1
+Kustomize Version: v5.8.1
+KUBECONFIG=/home/abdi0408/.kube/config
+default
+NAME       STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+inet4031   Ready    control-plane   67d   v1.36.4+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-38-generic (arm64)   containerd://2.3.4-k3s1.36
+
+## helm
+version.BuildInfo{Version:"v4.3.1", GitCommit:"c0d08d0d6d9424d4a14febb5e8a3e51b0dd00dff", GitTreeState:"clean", GoVersion:"go1.27.2", KubeClientVersion:"v1.37"}
+
+## tofu
+OpenTofu v1.13.1
+on linux_arm64
+
+## k6
+k6 v2.3.0 (commit/e088784614, go1.26.8, linux/arm64)
+
+## git
+git version 2.53.0
+
+## docker
+29.8.1 (client)
+
+## metrics-server (kubectl top)
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+inet4031   206m         20%      844Mi           51%         
+
+## memory (free -h)
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       778Mi        88Mi        19Mi       858Mi       846Mi
+Swap:          1.8Gi       887Mi       938Mi
+
+## k3s ctr (image import tool)
+Client:
+  Version:  v2.3.4-k3s1.36
+  Revision: 
+  Go version: go1.26.7
+
+
+## Prometheus release (monitoring)
+NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS  	CHART             	APP VERSION
+prometheus	monitoring	14      	2026-12-08 02:08:15.619785234 +0000 UTC	deployed	prometheus-29.35.0	v3.15.0    
+NAME                                             READY   STATUS    RESTARTS       AGE
+prometheus-kube-state-metrics-86f6b846bf-mt5wr   1/1     Running   23 (14d ago)   54d
+prometheus-prometheus-node-exporter-bcqhk        1/1     Running   23 (14d ago)   54d
+prometheus-server-6944b769c9-bcb42               2/2     Running   33 (14d ago)   47d
+
+## helper files the table names
+-rwxrwxr-x 1 abdi0408 abdi0408 4173 Oct 29 01:42 week-7/deploy.sh
+-rw-rw-r-- 1 abdi0408 abdi0408 945 Oct 29 02:28 week-8/ruleset.json
+-rw-rw-r-- 1 abdi0408 abdi0408 2418 Oct 29 01:42 .github/workflows/deploy-gate.yml
+-rwxrwxr-x 1 abdi0408 abdi0408 1993 Nov  8 18:32 week-9/backup.sh
+-rwxrwxr-x 1 abdi0408 abdi0408  780 Nov  8 18:32 week-9/restore.sh
+-rwxrwxr-x 1 abdi0408 abdi0408 1311 Nov 12 02:14 week-10/run-k6.sh
+-rwxrwxr-x 1 abdi0408 abdi0408  974 Nov 12 02:14 week-10/sql.sh
