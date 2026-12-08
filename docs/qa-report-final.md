@@ -4,7 +4,7 @@ Status legend: [ ] not run   [x] pass   [F] fail
 Fill results as each criterion is executed. Do not pre-check boxes.
 
 ## C1 — web autoscales under >=3x baseline
-- [x] Baseline recorded: B = __2.86_ req/s (evidence/baseline-k6.txt)
+- [x] Baseline recorded: B = 2.86 req/s (evidence/baseline-k6.txt)
 - [ ] Stepped k6 reaches >= 3B
 - [ ] kubectl get hpa shows replicas 1 -> >=2 (evidence/hpa-over-time.txt)
 - [ ] http_req_failed < 0.01 during scale-out (evidence/scaleout-k6.txt)
