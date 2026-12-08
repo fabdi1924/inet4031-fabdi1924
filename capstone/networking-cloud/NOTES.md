@@ -205,21 +205,43 @@ git push -u origin baseline-k6-$(date -u +%Y%m%d)
 
 ---
 
-## 4. Crit 1 — HPA scale-out (TODO)
+## 
+## 4. Crit 1 — HPA scale-out (DONE, merge ddef531)
 
-Planned commands (fill in as executed):
+Changes (tofu, applied by week-7/deploy.sh after the gate):
+- week-5/web.tf: memory limit 256Mi -> 128Mi; added strategy RollingUpdate
+  maxUnavailable 0 / maxSurge 1
+- week-5/hpa.tf: new kubernetes_horizontal_pod_autoscaler_v2 "web"
+  min 1 / max 4, CPU target 60%, scaleUp stabilization 0s,
+  select_policy Max (scaleUp) / Min (scaleDown)
+- week-10/hpa-stepped.js: ramping-arrival-rate 3 -> 10 -> 15 req/s
 
-# web Deployment: requests 64Mi/100m, limits 128Mi/500m, readiness /health:5000
-# web HPA: min 1, max 4, CPU 60%, scaleUp stabilization 0s
-# stepped k6 ramping-arrival-rate ~2.86 -> 12-15 req/s, hold each step >=60s
+errors along the way: the HPA apply failed with
+  spec.behavior.scaleUp.selectPolicy: Unsupported value: ""
+because select_policy was unset. Fix: select_policy = "Max" / "Min".
+(A sed attempt corrupted hpa.tf; rewrote the file with a heredoc.)
 
-( for i in $(seq 1 48); do
+Evidence (two terminals started together):
+./week-10/run-k6.sh week-10/hpa-stepped.js scaleout 2>&1 | tee evidence/scaleout-k6.txt
+( for i in $(seq 1 60); do
     date -u +%H:%M:%S
     kubectl get hpa web-hpa -n default
     kubectl get pods -n default -l app=web
     echo ---
     sleep 5
   done ) | tee evidence/hpa-over-time.txt
+
+Result:
+- scaleout-k6.txt: 8.71 req/s average (>=3x baseline 2.86), 0.00% failed,
+  p95 49.57ms, thresholds passed
+- hpa-over-time.txt: TARGETS crossed 60% (peaked 94%), REPLICAS 1 -> 2 (line 132)
+  -> 3 (line 260) -> back to 1. MAXPODS 4.
+
+Confirmed after deploy.sh:
+kubectl get hpa web-hpa -n default
+kubectl get deploy web -n default -o jsonpath='{.spec.template.spec.containers[0].resources.limits}{"\n"}'
+kubectl get deploy web -n default -o jsonpath='{.spec.strategy}{"\n"}'
+
 
 ---
 
