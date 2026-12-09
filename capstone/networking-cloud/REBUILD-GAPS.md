@@ -22,3 +22,10 @@ Each entry: what the doc said vs what was actually needed.
 - **Fix:** added an `initContainer` (`busybox`, `run_as_user = "0"`) that runs `chown -R 999:999 /var/lib/postgresql/data`, set `run_as_user = "999"` on the db pod, and changed the readiness probe from `exec pg_isready` to `tcp_socket { port = 5432 }` so postgres isn't killed while it recovers.
 - **Also:** `week-4-web:v3` image was missing from k3s containerd; had to `docker tag` v2 → v3, `docker save`, and `sudo k3s ctr images import`.
 - **Lesson** deleting the PVC alone did not fix it — the data dir re-enters recovery mode on restart. The initContainer + tcp probe is the actual fix.
+
+## k6 not installed by README §1
+- **Symptom:** `./week-10/run-k6.sh` failed with `k6: command not found` on the fresh VM.
+- **Cause:** README §1 says "install k6 per https://k6.io/docs/get-started/installation/" with no command. The official apt method (adding the k6 repo + GPG key) fails on this Ubuntu release: `NO_PUBKEY C780D0BDB1A69C86` / "key has an unsupported filetype", so `apt install k6` finds no package.
+- **Fix:** download the ARM64 binary directly from GitHub releases:
+  `curl -L https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-arm64.tar.gz -o /tmp/k6.tar.gz && tar -xzf /tmp/k6.tar.gz -C /tmp && sudo mv /tmp/k6-v2.4.0-linux-arm64/k6 /usr/local/bin/k6 && sudo chmod +x /usr/local/bin/k6`
+- **README fix:** §1 should give this binary-download command instead of pointing at the docs (the apt path is broken on this Ubuntu).
