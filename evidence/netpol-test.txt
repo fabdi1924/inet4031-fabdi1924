@@ -1,14 +1,15 @@
-### NetworkPolicy test — db-clients (app=db, port 5432)
-### Date: 2026-12-09T04:06:46Z
-### Policy allows app=web and app=db-exporter to db:5432; all other pods denied.
-
-## ALLOWED: from an existing web pod -> db:5432
+BEFORE:
 ALLOWED
-
-## DENIED: from a temporary pod labeled app=other -> db:5432
+AFTER (web allowed):
+ALLOWED
+AFTER (db non-web denied):
+Defaulted container "db" out of: db, fix-perms (init)
+error: Internal error occurred: Internal error occurred: error executing command in container: failed to exec in container: failed to start exec "bb4b0172800d9f2859822bf0c9f09808052c4254f640f1d11178c4d396a05ef2": OCI runtime exec failed: exec failed: unable to start container process: exec: "python": executable file not found in $PATH
+error: unknown flag: --limits
+See 'kubectl run --help' for usage.
+error: unknown flag: --limits
+See 'kubectl run --help' for usage.
 All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
 If you don't see a command prompt, try pressing enter.
 DENIED
 pod "nettest" deleted from default namespace
-
-## (debug pod deleted by --rm)

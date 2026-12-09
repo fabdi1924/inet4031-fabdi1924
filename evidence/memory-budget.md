@@ -1,31 +1,25 @@
-# Memory budget — added/scaled beyond baseline
+# Memory budget
 
-Budget: added or scaled memory limits must stay under 768Mi beyond today's
-baseline. maxReplicas capped at 4 (Flask-tier cap); db not scaled.
+## maxReplicas
+4
 
-## Baseline (not counted as "added")
-- web:      1 replica x 128Mi limit (limit was reduced 256Mi -> 128Mi in C1)
-- db:       1 replica x 512Mi limit (not scaled)
-- db-exporter: existing, not scaled
-- Prometheus (monitoring): existing Helm release, not scaled by this work
+## web resources
+{"limits":{"cpu":"500m","memory":"128Mi"},"requests":{"cpu":"50m","memory":"64Mi"}}
 
-## Added / scaled beyond baseline
-- web surge: maxReplicas 4 - baseline 1 = 3 extra replicas x 128Mi = 384Mi
-- debug pods: transient DNS-check pod, limit 64Mi, deleted after use (worst case 64Mi)
-- db: NOT scaled (rule: do not scale the database) = 0Mi
-- HPA/PDB: control objects, no container memory limits
+## db resources
+{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"100m","memory":"128Mi"}}
 
-Total added limit = 384Mi + 64Mi = 448Mi
-448Mi < 768Mi  ->  under budget.
+## actual usage
+NAME                           CPU(cores)   MEMORY(bytes)   
+db-549b76cf5-ngzzd             3m           27Mi            
+db-exporter-79c48f9f55-69l2m   1m           7Mi             
+web-6944db545c-tvb7j           11m          30Mi            
 
-## Live checks
-- kubectl get hpa web-hpa -n default -> maxReplicas 4
-- kubectl get deploy web ... resources -> limits {"cpu":"500m","memory":"128Mi"},
-  requests {"cpu":"50m","memory":"64Mi"}
-- kubectl top pods -n default -> web 30Mi, db 34Mi (actual usage well under limits)
-- free -h -> Mem 1.6Gi total, 809Mi available (node headroom observed)
+## node memory
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.8Gi       211Mi        98Mi       3.5Gi       3.5Gi
+Swap:          3.6Gi        24Ki       3.6Gi
 
-## Note
-The web limit was reduced from 256Mi to 128Mi so that 4 replicas fit:
-(4 - 1) x 128Mi = 384Mi surge, leaving headroom for a transient debug pod
-(<=64Mi) under the 768Mi cap.
+## arithmetic
+web limit 128Mi; surge (4-1) x 128Mi = 384Mi; + debug pod <=64Mi = 448Mi < 768Mi budget
+db not scaled (1 replica, 512Mi limit)
