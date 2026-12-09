@@ -1,0 +1,14 @@
+### NetworkPolicy test — db-clients (app=db, port 5432)
+### Date: 2026-12-09T04:06:46Z
+### Policy allows app=web and app=db-exporter to db:5432; all other pods denied.
+
+## ALLOWED: from an existing web pod -> db:5432
+ALLOWED
+
+## DENIED: from a temporary pod labeled app=other -> db:5432
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+DENIED
+pod "nettest" deleted from default namespace
+
+## (debug pod deleted by --rm)

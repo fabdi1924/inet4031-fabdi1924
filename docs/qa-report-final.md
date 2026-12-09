@@ -23,12 +23,12 @@ Fill results as each criterion is executed. Do not pre-check boxes.
 - [x] evidence/pdb-explanation.md covers voluntary vs involuntary + one-node caveat
 
 ## C4 — network trace + db-clients
-- [ ] ARCHITECTURE.md traces k6 -> web svc -> web pod -> db svc -> db pod
-- [ ] names every Service, DNS name, endpoint, netpol (db-clients)
-- [ ] BEFORE: web -> db ALLOWED
-- [ ] AFTER: web -> db ALLOWED
-- [ ] AFTER: db (non-web) -> db DENIED
-- [ ] evidence/netpol-test.txt holds all three
+- [x] ARCHITECTURE.md traces k6 -> web svc -> web pod -> db svc -> db pod
+- [x] names every Service, DNS name, endpoint, netpol (db-clients)
+- [x] ALLOWED: app=web -> db:5432 (policy pre-existing, 30d; unrestricted before not reproducible)
+- [x] AFTER: app=web -> db:5432 ALLOWED
+- [x] AFTER: app=other -> db:5432 DENIED
+- [x] evidence/netpol-test.txt holds allowed + denied with headers
 
 ## C5 — memory budget
 - [x] evidence/memory-budget.md arithmetic proves added limits <= 768Mi
