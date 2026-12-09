@@ -5,7 +5,7 @@ resource "kubernetes_horizontal_pod_autoscaler_v2" "web" {
   }
 
   spec {
-    min_replicas = 1
+    min_replicas = 2
     max_replicas = 4
 
     scale_target_ref {
