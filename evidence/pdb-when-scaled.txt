@@ -1,0 +1,12 @@
+NAME      MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+web-pdb   1               N/A               2                     10m
+Name:           web-pdb
+Namespace:      default
+Min available:  1
+Selector:       app=web
+Status:
+    Allowed disruptions:  2
+    Current:              3
+    Desired:              1
+    Total:                3
+Events:                   <none>
