@@ -47,7 +47,11 @@ newgrp docker
   ```
   curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
   ```
-- k6: install per https://k6.io/docs/get-started/installation/
+- - k6 (ARM64 binary; the apt repo fails on this Ubuntu):
+curl -L https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-arm64.tar.gz -o /tmp/k6.tar.gz
+tar -xzf /tmp/k6.tar.gz -C /tmp
+sudo mv /tmp/k6-v2.4.0-linux-arm64/k6 /usr/local/bin/k6
+sudo chmod +x /usr/local/bin/k6
 
 `kubectl` comes with k3s.
 
