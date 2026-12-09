@@ -17,10 +17,10 @@ Fill results as each criterion is executed. Do not pre-check boxes.
 - [ ] http_req_failed < 0.01 whole run (evidence/drill-k6.txt)
 
 ## C3 — PDB
-- [ ] week-5/web-pdb.yaml minAvailable 1, selector app=web
-- [ ] evidence/pdb-at-start.txt (replicas 1) captured
-- [ ] evidence/pdb-when-scaled.txt (replicas 3) captured
-- [ ] evidence/pdb-explanation.md covers voluntary vs involuntary + one-node caveat
+- [x] week-5/web-pdb.yaml minAvailable 1, selector app=web
+- [x] evidence/pdb-at-start.txt (replicas 1: Current 1, Allowed disruptions 0) captured
+- [x] evidence/pdb-when-scaled.txt (replicas 3: Current 3, Allowed disruptions 2) captured
+- [x] evidence/pdb-explanation.md covers voluntary vs involuntary + one-node caveat
 
 ## C4 — network trace + db-clients
 - [ ] ARCHITECTURE.md traces k6 -> web svc -> web pod -> db svc -> db pod
