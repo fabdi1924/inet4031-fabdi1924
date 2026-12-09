@@ -1,58 +1,58 @@
-### TOOL-VERSIONS — 2026-12-08T02:11:20Z on inet4031
+### TOOL-VERSIONS — 2026-12-09T22:37:47Z 1924
 
 ## kubectl
-Client Version: v1.36.4+k3s1
+Client Version: v1.37.3+k3s1
 Kustomize Version: v5.8.1
-KUBECONFIG=/home/abdi0408/.kube/config
+KUBECONFIG=/home/fabdi1924/.kube/config
 default
-NAME       STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
-inet4031   Ready    control-plane   67d   v1.36.4+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-38-generic (arm64)   containerd://2.3.4-k3s1.36
+NAME   STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+1924   Ready    control-plane   8h    v1.37.3+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-48-generic (arm64)   containerd://2.3.7-k3s1
 
 ## helm
-version.BuildInfo{Version:"v4.3.1", GitCommit:"c0d08d0d6d9424d4a14febb5e8a3e51b0dd00dff", GitTreeState:"clean", GoVersion:"go1.27.2", KubeClientVersion:"v1.37"}
+version.BuildInfo{Version:"v3.22.2", GitCommit:"408a02119ceab973b89c93f17bd2b00400dc9ae5", GitTreeState:"clean", GoVersion:"go1.26.11"}
 
 ## tofu
-OpenTofu v1.13.1
+OpenTofu v1.13.11
 on linux_arm64
 
 ## k6
-k6 v2.3.0 (commit/e088784614, go1.26.8, linux/arm64)
+k6 v2.4.0 (commit/dd9395906d, go1.26.11, linux/arm64)
 
 ## git
 git version 2.53.0
 
 ## docker
-29.8.1 (client)
+29.1.3 (client)
 
 ## metrics-server (kubectl top)
-NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
-inet4031   206m         20%      844Mi           51%         
+NAME   CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+1924   218m         10%      2067Mi          38%         
 
 ## memory (free -h)
                total        used        free      shared  buff/cache   available
-Mem:           1.6Gi       778Mi        88Mi        19Mi       858Mi       846Mi
-Swap:          1.8Gi       887Mi       938Mi
+Mem:           5.3Gi       1.8Gi       221Mi        98Mi       3.5Gi       3.5Gi
+Swap:          3.6Gi        24Ki       3.6Gi
 
 ## k3s ctr (image import tool)
 Client:
-  Version:  v2.3.4-k3s1.36
+  Version:  v2.3.7-k3s1
   Revision: 
-  Go version: go1.26.7
+  Go version: go1.26.11
 
 
 ## Prometheus release (monitoring)
 NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS  	CHART             	APP VERSION
-prometheus	monitoring	14      	2026-12-08 02:08:15.619785234 +0000 UTC	deployed	prometheus-29.35.0	v3.15.0    
-NAME                                             READY   STATUS    RESTARTS       AGE
-prometheus-kube-state-metrics-86f6b846bf-mt5wr   1/1     Running   23 (14d ago)   54d
-prometheus-prometheus-node-exporter-bcqhk        1/1     Running   23 (14d ago)   54d
-prometheus-server-6944b769c9-bcb42               2/2     Running   33 (14d ago)   47d
+prometheus	monitoring	4       	2026-12-09 22:36:06.723564785 +0000 UTC	deployed	prometheus-29.35.0	v3.15.0    
+NAME                                             READY   STATUS    RESTARTS   AGE
+prometheus-kube-state-metrics-54dc6d7965-sbdss   1/1     Running   0          32m
+prometheus-prometheus-node-exporter-zspxj        1/1     Running   0          32m
+prometheus-server-85cfcc4c7b-bz5c2               2/2     Running   0          32m
 
 ## helper files the table names
--rwxrwxr-x 1 abdi0408 abdi0408 4173 Oct 29 01:42 week-7/deploy.sh
--rw-rw-r-- 1 abdi0408 abdi0408 945 Oct 29 02:28 week-8/ruleset.json
--rw-rw-r-- 1 abdi0408 abdi0408 2418 Oct 29 01:42 .github/workflows/deploy-gate.yml
--rwxrwxr-x 1 abdi0408 abdi0408 1993 Nov  8 18:32 week-9/backup.sh
--rwxrwxr-x 1 abdi0408 abdi0408  780 Nov  8 18:32 week-9/restore.sh
--rwxrwxr-x 1 abdi0408 abdi0408 1311 Nov 12 02:14 week-10/run-k6.sh
--rwxrwxr-x 1 abdi0408 abdi0408  974 Nov 12 02:14 week-10/sql.sh
+-rwxrwxr-x 1 fabdi1924 fabdi1924 4160 Dec  9 22:04 week-7/deploy.sh
+-rw-rw-r-- 1 fabdi1924 fabdi1924 945 Dec  9 14:19 week-8/ruleset.json
+-rw-rw-r-- 1 fabdi1924 fabdi1924 2418 Dec  9 14:19 .github/workflows/deploy-gate.yml
+-rwxrwxr-x 1 fabdi1924 fabdi1924 1993 Dec  9 14:19 week-9/backup.sh
+-rwxrwxr-x 1 fabdi1924 fabdi1924  780 Dec  9 14:19 week-9/restore.sh
+-rwxrwxr-x 1 fabdi1924 fabdi1924 1311 Dec  9 14:19 week-10/run-k6.sh
+-rwxrwxr-x 1 fabdi1924 fabdi1924  974 Dec  9 14:19 week-10/sql.sh

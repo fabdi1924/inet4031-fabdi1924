@@ -1,5 +1,5 @@
 NAME      MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
-web-pdb   1               N/A               2                     10m
+web-pdb   1               N/A               2                     109m
 Name:           web-pdb
 Namespace:      default
 Min available:  1

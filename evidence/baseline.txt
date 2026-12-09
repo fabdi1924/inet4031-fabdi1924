@@ -1,46 +1,46 @@
-### Environment Checkpoint — 2026-12-08T01:47:46Z on inet4031
+### Environment Checkpoint — 2026-12-09T22:37:11Z 1924
 
 ## kubectl get nodes -o wide
-NAME       STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
-inet4031   Ready    control-plane   67d   v1.36.4+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-38-generic (arm64)   containerd://2.3.4-k3s1.36
+NAME   STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION             CONTAINER-RUNTIME
+1924   Ready    control-plane   8h    v1.37.3+k3s1   10.0.2.15     <none>        Ubuntu 26.04.1 LTS   7.0.0-48-generic (arm64)   containerd://2.3.7-k3s1
 
 ## kubectl get deploy,svc,pods -n default
 NAME                          READY   UP-TO-DATE   AVAILABLE   AGE
-deployment.apps/db            1/1     1            1           29d
-deployment.apps/db-exporter   1/1     1            1           29d
-deployment.apps/web           1/1     1            1           29d
+deployment.apps/db            1/1     1            1           78m
+deployment.apps/db-exporter   1/1     1            1           78m
+deployment.apps/web           1/1     1            1           78m
 
 NAME                  TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
-service/db            ClusterIP   10.43.249.247   <none>        5432/TCP   32d
-service/db-exporter   ClusterIP   10.43.72.97     <none>        9187/TCP   29d
-service/kubernetes    ClusterIP   10.43.0.1       <none>        443/TCP    67d
-service/web           ClusterIP   10.43.149.136   <none>        8080/TCP   32d
+service/db            ClusterIP   10.43.231.251   <none>        5432/TCP   94m
+service/db-exporter   ClusterIP   10.43.70.173    <none>        9187/TCP   94m
+service/kubernetes    ClusterIP   10.43.0.1       <none>        443/TCP    8h
+service/web           ClusterIP   10.43.73.56     <none>        8080/TCP   94m
 
-NAME                               READY   STATUS    RESTARTS      AGE
-pod/db-68dc786d-2djrz              1/1     Running   2 (14d ago)   25d
-pod/db-exporter-5bd684db7b-pgqpg   1/1     Running   4 (14d ago)   29d
-pod/web-7b876d4578-5czsr           1/1     Running   7 (25m ago)   25d
+NAME                               READY   STATUS    RESTARTS   AGE
+pod/db-549b76cf5-ngzzd             1/1     Running   0          78m
+pod/db-exporter-79c48f9f55-69l2m   1/1     Running   0          78m
+pod/web-6944db545c-tvb7j           1/1     Running   0          72m
 
 ## kubectl get networkpolicy -n default
 NAME         POD-SELECTOR   AGE
-db-clients   app=db         29d
+db-clients   app=db         94m
 
 ## kubectl get pods -n monitoring
-NAME                                             READY   STATUS    RESTARTS       AGE
-prometheus-kube-state-metrics-86f6b846bf-mt5wr   1/1     Running   23 (14d ago)   53d
-prometheus-prometheus-node-exporter-bcqhk        1/1     Running   23 (14d ago)   53d
-prometheus-server-6944b769c9-bcb42               2/2     Running   33 (14d ago)   46d
+NAME                                             READY   STATUS    RESTARTS   AGE
+prometheus-kube-state-metrics-54dc6d7965-sbdss   1/1     Running   0          31m
+prometheus-prometheus-node-exporter-zspxj        1/1     Running   0          31m
+prometheus-server-85cfcc4c7b-bz5c2               2/2     Running   0          31m
 
 ## health check http_code
 200
 
 ## kubectl top nodes
-NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
-inet4031   220m         22%      904Mi           55%         
+NAME   CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+1924   215m         10%      2061Mi          38%         
 
 ## tail -5 ~/deploy.log
-2026-12-08 01:38:02 up to date at 7549484
-2026-12-08 01:40:02 up to date at 7549484
-2026-12-08 01:42:03 up to date at 7549484
-2026-12-08 01:44:01 up to date at 7549484
-2026-12-08 01:46:01 up to date at 7549484
+
+
+For more information on running Prometheus, visit:
+https://prometheus.io/
+2026-12-09 22:36:07 deployed 19b144a

@@ -8,30 +8,29 @@
 
   █ TOTAL RESULTS 
 
-    checks_total.......: 2367    8.75842/s
-    checks_succeeded...: 100.00% 2367 out of 2367
-    checks_failed......: 0.00%   0 out of 2367
+    checks_total.......: 2370    8.777157/s
+    checks_succeeded...: 100.00% 2370 out of 2370
+    checks_failed......: 0.00%   0 out of 2370
 
     ✓ status 200
 
     HTTP
-    http_req_duration..............: avg=15.18ms min=3.56ms med=8.81ms max=982.65ms p(90)=22.36ms p(95)=30.05ms
-      { expected_response:true }...: avg=15.18ms min=3.56ms med=8.81ms max=982.65ms p(90)=22.36ms p(95)=30.05ms
-    http_req_failed................: 0.00%  0 out of 2367
-    http_reqs......................: 2367   8.75842/s
+    http_req_duration..............: avg=12.99ms min=3.38ms med=12.84ms max=44.84ms p(90)=19.43ms p(95)=20.94ms
+      { expected_response:true }...: avg=12.99ms min=3.38ms med=12.84ms max=44.84ms p(90)=19.43ms p(95)=20.94ms
+    http_req_failed................: 0.00%  0 out of 2370
+    http_reqs......................: 2370   8.777157/s
 
     EXECUTION
-    dropped_iterations.............: 3      0.011101/s
-    iteration_duration.............: avg=17.51ms min=3.76ms med=9.46ms max=983.13ms p(90)=25.29ms p(95)=35.66ms
-    iterations.....................: 2367   8.75842/s
-    vus............................: 0      min=0         max=10
-    vus_max........................: 12     min=10        max=12
+    iteration_duration.............: avg=13.89ms min=3.58ms med=13.67ms max=50.87ms p(90)=20.96ms p(95)=22.54ms
+    iterations.....................: 2370   8.777157/s
+    vus............................: 0      min=0         max=1 
+    vus_max........................: 10     min=10        max=10
 
     NETWORK
-    data_received..................: 8.8 MB 32 kB/s
-    data_sent......................: 175 kB 648 B/s
+    data_received..................: 3.4 MB 13 kB/s
+    data_sent......................: 171 kB 632 B/s
 
 
 
-scaleout: p50 9 ms | p95 30 ms | 8.8 requests/s | 0.0% failed | 4 KB per response
+scaleout: p50 13 ms | p95 21 ms | 8.8 requests/s | 0.0% failed | 1 KB per response
 Thresholds: all passed.
