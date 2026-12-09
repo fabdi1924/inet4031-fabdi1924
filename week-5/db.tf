@@ -40,6 +40,25 @@ resource "kubernetes_deployment_v1" "db" {
       }
 
       spec {
+        security_context {
+          run_as_user = "999"
+        }
+
+        init_container {
+          name    = "fix-perms"
+          image   = "busybox:latest"
+          command = ["sh", "-c", "chown -R 999:999 /var/lib/postgresql/data"]
+
+          security_context {
+            run_as_user = "0"
+          }
+
+          volume_mount {
+            name       = "db-data"
+            mount_path = "/var/lib/postgresql/data"
+          }
+        }
+
         container {
           name  = "db"
           image = "postgres:16"
@@ -82,11 +101,11 @@ resource "kubernetes_deployment_v1" "db" {
 
           }
           readiness_probe {
-            exec {
-              command = ["sh", "-c", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB"]
+            tcp_socket {
+              port = 5432
             }
 
-            initial_delay_seconds = 5
+            initial_delay_seconds = 10
             period_seconds        = 5
             timeout_seconds       = 5
           }
