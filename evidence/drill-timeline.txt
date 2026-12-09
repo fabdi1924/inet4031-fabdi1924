@@ -1,0 +1,5 @@
+2026-12-09T02:08:33Z  k6 steady load start (10 VUs, 4m, 2 replicas, image v2)
+2026-12-09T02:09:23Z  deleted pod web-8465f5f468-827nw
+2026-12-09T02:12:26Z  rollout start: PR merged, Deploy gate -> deploy.sh, image v2 -> v3
+2026-12-09T02:13:06Z  rollout complete
+2026-12-09T02:14:06Z  k6 end

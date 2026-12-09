@@ -11,10 +11,10 @@ Fill results as each criterion is executed. Do not pre-check boxes.
 - [x] maxReplicas = 4 in HPA manifest (MAXPODS 4 in hpa-over-time.txt)
 
 ## C2 — pod delete + rollout under load, <1% fail for 3m
-- [ ] k6 steady 3m, 10 VUs, web Service target only
-- [ ] one web pod deleted mid-run; timestamp recorded (evidence/drill-timeline.txt)
-- [ ] new image tag shipped via PR -> Deploy gate -> deploy.sh; start/end recorded
-- [ ] http_req_failed < 0.01 whole run (evidence/drill-k6.txt)
+- [x] k6 steady 3m, 10 VUs, web Service target only
+- [x] one web pod deleted mid-run; timestamp recorded (evidence/drill-timeline.txt)
+- [x] new image tag shipped via PR -> Deploy gate -> deploy.sh; start/end recorded
+- [x] http_req_failed < 0.01 whole run (evidence/drill-k6.txt)
 
 ## C3 — PDB
 - [x] week-5/web-pdb.yaml minAvailable 1, selector app=web
