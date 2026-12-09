@@ -31,9 +31,9 @@ Fill results as each criterion is executed. Do not pre-check boxes.
 - [ ] evidence/netpol-test.txt holds all three
 
 ## C5 — memory budget
-- [ ] evidence/memory-budget.md arithmetic proves added limits <= 768Mi
-- [ ] maxReplicas capped (4) in HPA manifest
-- [ ] free -h and kubectl top pods -A captured
+- [x] evidence/memory-budget.md arithmetic proves added limits <= 768Mi
+- [x] maxReplicas capped (4) in HPA manifest
+- [x] free -h and kubectl top pods -A captured
 
 ## Known limits (Local VM)
 - single node: PDB guards voluntary eviction only; a node failure takes everything down
